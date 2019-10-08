@@ -1,7 +1,7 @@
 # SPRINT 1
  - Primary Goal : Set up the GUI interface and ensure it works properly. Also implement core features such as ability to draw a basic 2D shape. 
 
-#  - Lists
+#  Lists
 Reliability https://github.com/WSU-4110/Math_Scriptum/issues/21
 Program will allow users anonymity https://github.com/WSU-4110/Math_Scriptum/issues/18
 Security https://github.com/WSU-4110/Math_Scriptum/issues/17

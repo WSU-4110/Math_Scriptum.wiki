@@ -11,10 +11,16 @@ Take notes https://github.com/WSU-4110/Math_Scriptum/issues/4
 # Hours
 ## total projected work hours for sprint 1 : 60-64 hours. 15-16 hours for each member
 
-## Meeting 09/26/2019 3:30PM-5:15PM
-Discuss sprint 1 objectives and start structuring required classes and class functions for the application. 
+# Meetings:
+## Meeting 09/26/2019 3:30PM->5:15PM
+- Discuss sprint 1 objectives and start structuring required classes and class functions for the application. 
+- Finalize schedules to setup 2-3 weekly meetings every week.
+- Set up potentially 2 days for scrum meetings per week and a work day. 
+  Tuesday and Thursday 3:00 - 5:00 pm, Friday 3:00 - 7:00pm if needed for work.
 
-Finalize schedules to setup 2-3 weekly meetings every week 
+## Meeting 10/03/2019 5PM->6:45PM
+- Finalize story distribution.
+- Decided next meeting date/time for Group Assignment - Use Case Diagram and Project.
+- Chose when story completion due for compilation/debug. 
 
-Set up 2 scrum meetings per week, Tuesday and Thursday 3:00 - 5:00 pm and Friday 3:00 - 7:00pm if needed
 

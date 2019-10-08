@@ -11,7 +11,8 @@ Choose mathematical topic https://github.com/WSU-4110/Math_Scriptum/issues/1
 Take notes https://github.com/WSU-4110/Math_Scriptum/issues/4
 
 # Hours
-## Total projected work hours for sprint 1 : 60-64 hours. 15-16 hours for each member
+## Sprint 1:
+Total projected work hours estimated: 60-64 hours. 15-16 hours for each member.
 
 # Meetings:
 ## Meeting 09/26/2019 3:30PM->5:15PM

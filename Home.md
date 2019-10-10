@@ -26,4 +26,12 @@ Total projected work hours estimated: 60-64 hours. 15-16 hours for each member.
 - Decided next meeting date/time for Group Assignment - Use Case Diagram and Project.
 - Chose when story completion due for compilation/debug. 
 
+## Meeting 10/08/2019 4PM->5:30PM
+- Discussed and worked on Assignment 3.
+- verified sprint 1 finalization.
+
+## Meeting 10/10/2019 4PM->5:15PM
+- finalized and submitted Assignment 3.
+- Practice demonstration for presentation 2.
+
 

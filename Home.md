@@ -4,7 +4,7 @@ Total projected work hours estimated: 60-64 hours. 15-16 hours for each member.
 
 # Objectives/Goal:
 ## Sprint 1
- - Primary Goal : Set up the GUI interface and ensure it works properly. Also implement core features such as ability to draw a basic 2D shape. 
+- Primary Goal : Set up the GUI interface and ensure it works properly. Also implement core features such as ability to draw a basic 2D shape. 
 
 # Story/Issue List
 ## Sprint 1:

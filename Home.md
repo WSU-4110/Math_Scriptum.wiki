@@ -13,7 +13,7 @@ Total projected work hours estimated: 60-64 hours. 15-16 hours for each member.
 - Take notes https://github.com/WSU-4110/Math_Scriptum/issues/4
 ## Sprint 1 Meetings:
 ### Date: 09/26/2019 | *Time:* 3:30PM->5:15PM
---- | ---
+### --- | ---
 - Discuss sprint 1 objectives and start structuring required classes and class functions for the application. 
 - Finalize schedules to setup 2-3 weekly meetings every week.
 - Set up potentially 2 days for scrum meetings per week and a work day. 

@@ -28,10 +28,11 @@ Total projected work hours estimated: 60-64 hours. 15-16 hours for each member.
 
 ## Meeting 10/08/2019 4PM->5:30PM
 - Discussed and worked on Assignment 3.
-- verified sprint 1 finalization.
+- Verified sprint 1 completion for all stories/issues.
+- All sprint 1 stories/issues compiled to produce a prototype demo executable.
 
 ## Meeting 10/10/2019 4PM->5:15PM
-- finalized and submitted Assignment 3.
+- Finalized and submitted Assignment 3.
+- Final edits, check for bugs, and compilation of demo executable.
 - Practice demonstration for presentation 2.
-
 

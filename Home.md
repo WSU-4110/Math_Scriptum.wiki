@@ -18,7 +18,8 @@ Total projected work hours estimated: 60-64 hours. 15-16 hours for each member.
 - Finalize schedules to setup 2-3 weekly meetings every week.
 - Set up potentially 2 days for scrum meetings per week and a work day. 
   Tuesday and Thursday 3:00 - 5:00 pm, Friday 3:00 - 7:00pm if needed for work.
-### Date: 10/03/2019 *Time:* 5PM->6:45PM
+Date: 10/03/2019 | Time: 5PM->6:45PM
+--- | ---
 - Finalize story distribution.
 - Decided next meeting date/time for Group Assignment - Use Case Diagram and Project.
 - Chose when story completion due for compilation/debug. 

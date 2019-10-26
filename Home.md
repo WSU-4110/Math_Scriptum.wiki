@@ -7,8 +7,8 @@ Total projected work hours estimated per sprint: 60-64 hours. Therefore, 15-16 h
 
 # Story/Issue List
 ## Sprint 1:
-- [x] Reliability https://github.com/WSU-4110/Math_Scriptum/issues/21
-- [x] Program will allow users anonymity https://github.com/WSU-4110/Math_Scriptum/issues/18
+- [ x ] Reliability https://github.com/WSU-4110/Math_Scriptum/issues/21
+- [ x ] Program will allow users anonymity https://github.com/WSU-4110/Math_Scriptum/issues/18
 - [x] Security https://github.com/WSU-4110/Math_Scriptum/issues/17
 - [x] Draw 2D Shapes https://github.com/WSU-4110/Math_Scriptum/issues/2
 - [x] Copy Notes to project https://github.com/WSU-4110/Math_Scriptum/issues/14

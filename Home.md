@@ -1,6 +1,5 @@
 # Hours
-## Sprint 1:
-Total projected work hours estimated: 60-64 hours. 15-16 hours for each member.
+Total projected work hours estimated per sprint: 60-64 hours. Therefore, 15-16 hours for each member.
 
 # Objectives/Goal:
 ## Sprint 1
@@ -16,7 +15,13 @@ Total projected work hours estimated: 60-64 hours. 15-16 hours for each member.
 - Choose mathematical topic https://github.com/WSU-4110/Math_Scriptum/issues/1
 - Take notes https://github.com/WSU-4110/Math_Scriptum/issues/4
 
-## Sprint 1:
+## Sprint 2:
+- Choose equations based on topic https://github.com/WSU-4110/Math_Scriptum/issues/5
+- Insert built in 2D mathematical graphs https://github.com/WSU-4110/Math_Scriptum/issues/3
+- Set parameter of 2D Shapes https://github.com/WSU-4110/Math_Scriptum/issues/12
+- Set Size of 2D Shapes https://github.com/WSU-4110/Math_Scriptum/issues/13
+- Set steps of 2D shapes https://github.com/WSU-4110/Math_Scriptum/issues/15
 - Save all work by user https://github.com/WSU-4110/Math_Scriptum/issues/6
+- Display built in 2D shapes https://github.com/WSU-4110/Math_Scriptum/issues/7
 
 

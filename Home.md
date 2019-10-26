@@ -43,3 +43,20 @@ Date: 10/10/2019 | Time: 4PM->5:15PM
 - Final edits, check for bugs, and compilation of demo executable.
 - Practice demonstration for presentation 2.
 ## Sprint 2:
+Date: 10/17/2019 | Time: 6:45->8PM
+--- | ---
+- Finalized Sprint 2 objectives and goals.
+- Distributed Sprint 2 stories.
+- Scheduled Sprint 2 code deadline to 10/24/19.
+
+Date: 10/22/2019 | Time: 4PM->5:30PM
+--- | ---
+- Discussed and worked on Assignment 4.
+- Verified progress of Sprint 2
+- Scheduled emergency meeting on Friday should there be issues.
+
+Date: 10/24/2019 | Time: 6:45->8:15PM
+--- | ---
+- Individual story completion progress checked and finalized.
+- Beginning branching, committing, merging for all stories.
+- Schedule the final debug and compilation day on 10/29/19.

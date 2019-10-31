@@ -16,11 +16,11 @@ Total projected work hours estimated per sprint: 60-64 hours. Therefore, 15-16 h
 - [x] Take notes https://github.com/WSU-4110/Math_Scriptum/issues/4
 
 ## Sprint 2:
-- [ ] Choose equations based on topic https://github.com/WSU-4110/Math_Scriptum/issues/5
-- [ ] Insert built in 2D mathematical graphs https://github.com/WSU-4110/Math_Scriptum/issues/3
-- [ ] Set parameter of 2D Shapes https://github.com/WSU-4110/Math_Scriptum/issues/12
-- [ ] Set Size of 2D Shapes https://github.com/WSU-4110/Math_Scriptum/issues/13
-- [ ] Set steps of 2D shapes https://github.com/WSU-4110/Math_Scriptum/issues/15
+- [x] Choose equations based on topic https://github.com/WSU-4110/Math_Scriptum/issues/5
+- [x] Insert built in 2D mathematical graphs https://github.com/WSU-4110/Math_Scriptum/issues/3
+- [x] Set parameter of 2D Shapes https://github.com/WSU-4110/Math_Scriptum/issues/12
+- [x] Set Size of 2D Shapes https://github.com/WSU-4110/Math_Scriptum/issues/13
+- [x] Set steps of 2D shapes https://github.com/WSU-4110/Math_Scriptum/issues/15
 - [x] Save all work by user https://github.com/WSU-4110/Math_Scriptum/issues/6
 - [x] Display built in 2D shapes https://github.com/WSU-4110/Math_Scriptum/issues/7
 

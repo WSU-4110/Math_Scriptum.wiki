@@ -5,6 +5,9 @@ Total projected work hours estimated per sprint: 60-64 hours. Therefore, 15-16 h
 ## Sprint 1
 - Primary Goal : Set up the GUI interface and ensure it works properly. Also implement core features such as ability to draw a basic 2D shape. 
 
+## Sprint 2
+- Primary Goal : Improve the ability to draw shapes, add the ability to draw graphs and save progress, and edit shapes on GUI interface, while ensuring it works properly. Implement more core features. 
+
 # Story/Issue List
 ## Sprint 1:
 - [x] Reliability https://github.com/WSU-4110/Math_Scriptum/issues/21

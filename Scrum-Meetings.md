@@ -49,3 +49,10 @@ Date: 10/29/2019 | Time: 4PM->5:30PM
 - Merged Branches and resolved bugs
 - Adjusted UI 
 - Planned meeting for last bug fixes and changes
+
+Date: 10/31/2019 | Time: 3PM->5:30PM
+--- | ---
+- Merged Branches and adjusted UI 
+- Fixed XML file to resolve merge error and resolved bugs
+- Assigned Sprint 3 stories
+- Practiced presentation 

@@ -24,4 +24,12 @@ Total projected work hours estimated per sprint: 60-64 hours. Therefore, 15-16 h
 - [x] Save all work by user https://github.com/WSU-4110/Math_Scriptum/issues/6
 - [x] Display built in 2D shapes https://github.com/WSU-4110/Math_Scriptum/issues/7
 
-
+## Sprint 3:
+- [] Display 2D shape change options as chosen by user https://github.com/WSU-4110/Math_Scriptum/issues/8
+- [] Display functions and equations as selected by user https://github.com/WSU-4110/Math_Scriptum/issues/9
+- [] Allow users to export notes to PDF format  https://github.com/WSU-4110/Math_Scriptum/issues/10
+- [] Change color of shapes and background https://github.com/WSU-4110/Math_Scriptum/issues/11
+- [] Minimal latency when notes are being typed https://github.com/WSU-4110/Math_Scriptum/issues/16
+- [] Embed keyboard shortcuts for faster graph selection https://github.com/WSU-4110/Math_Scriptum/issues/19
+- [] Program can run on Windows, Mac, and Linux https://github.com/WSU-4110/Math_Scriptum/issues/20
+- [] Shape Bug https://github.com/WSU-4110/Math_Scriptum/issues/22

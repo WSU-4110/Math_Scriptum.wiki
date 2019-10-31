@@ -43,16 +43,15 @@ Date: 10/24/2019 | Time: 6:45->8:15PM
 - Beginning branching, committing, merging for all stories.
 - Schedule the final debug and compilation day on 10/29/19.
 
-
 Date: 10/29/2019 | Time: 4PM->5:30PM
 --- | ---
-- Merged Branches and resolved bugs
-- Adjusted UI 
-- Planned meeting for last bug fixes and changes
+- Merged Branches and resolved bugs.
+- Adjusted UI.
+- Planned meeting for last bug fixes and changes.
 
 Date: 10/31/2019 | Time: 3PM->5:15PM
 --- | ---
-- Merged Branches and adjusted UI 
-- Fixed XML file to resolve merge error and resolved bugs
-- Assigned Sprint 3 stories
-- Practiced presentation 
+- Merged Branches and adjusted UI.
+- Fixed XML file to resolve merge error and resolved bugs.
+- Assigned Sprint 3 stories.
+- Practiced presentation.

@@ -55,3 +55,10 @@ Date: 10/31/2019 | Time: 3PM->5:15PM
 - Fixed XML file to resolve merge error and resolved bugs.
 - Assigned Sprint 3 stories.
 - Practiced presentation.
+
+# Sprint 2:
+Date: 11/07/2019 | Time: 4PM->5:30PM
+--- | ---
+- Sprint 2 retrospective.
+- Brainstorm UI final design. (What to add, how it should look)
+- Decide layout of final UI. (Where everything should be)

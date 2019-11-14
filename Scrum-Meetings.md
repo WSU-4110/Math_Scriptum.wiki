@@ -56,7 +56,7 @@ Date: 10/31/2019 | Time: 3PM->5:15PM
 - Assigned Sprint 3 stories.
 - Practiced presentation.
 
-# Sprint 2:
+# Sprint 3:
 Date: 11/07/2019 | Time: 4PM->5:30PM
 --- | ---
 - Sprint 2 retrospective.

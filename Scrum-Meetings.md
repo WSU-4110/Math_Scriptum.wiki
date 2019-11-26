@@ -30,6 +30,7 @@ Date: 10/17/2019 | Time: 6:45->8PM
 - Finalized Sprint 2 objectives and goals.
 - Distributed Sprint 2 stories.
 - Scheduled Sprint 2 code deadline to 10/24/19.
+- Sprint 1 retrospective
 
 Date: 10/22/2019 | Time: 4PM->5:30PM
 --- | ---
@@ -62,3 +63,28 @@ Date: 11/07/2019 | Time: 4PM->5:30PM
 - Sprint 2 retrospective.
 - Brainstorm UI final design. (What to add, how it should look)
 - Decide layout of final UI. (Where everything should be)
+
+Date: 11/14/2019 | Time: 4PM->5:30PM
+--- | ---
+- Discussed story struggles/progress and issues encountered.
+- Finalized alternatives and what to do for stories.
+- Fixed various bugs.
+
+Date: 11/19/2019 | Time: 4PM->5:30PM
+--- | ---
+- Merge Jack's branch.
+- Merge Abdella's branch.
+- Fix bugs and XML errors.
+- 7PM->8PM: Merge Sishir's branch.
+
+Date: 11/21/2019 | Time: 4PM->5:30PM
+--- | ---
+- Checked Merged Branches and adjusted UI.
+- Fixed XML file to resolve merge error(s) and resolved bugs.
+- Ensured executable master branch and practiced presentation.
+
+Date: 11/26/2019 | Time: 4PM->5:30PM
+--- | ---
+- Sprint 3 retrospective.
+- Discuss how and where to clean up the code.
+- Finalize Unit testing method.

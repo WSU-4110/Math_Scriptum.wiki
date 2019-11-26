@@ -75,7 +75,7 @@ Date: 11/19/2019 | Time: 4PM->5:30PM
 - Merge Jack's branch.
 - Merge Abdella's branch.
 - Fix bugs and XML errors.
-- 7PM -> 8PM : Merge Sishir's branch.
+- 7PM -> 8PM: Merge Sishir's branch.
 
 Date: 11/21/2019 | Time: 4PM->5:30PM
 --- | ---

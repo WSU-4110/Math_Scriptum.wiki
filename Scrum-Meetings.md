@@ -88,3 +88,9 @@ Date: 11/26/2019 | Time: 4PM->5:30PM
 - Sprint 3 retrospective.
 - Discuss how and where to clean up the code.
 - Finalize Unit testing method.
+
+Date: 12/05/2019 | Time: 4PM->5:30PM
+--- | ---
+- Clean up code. 
+- Clean up comments and add more where necessary.
+- Discuss Assignment.
